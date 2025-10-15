@@ -1,0 +1,25 @@
+# Virtual environment
+venv/
+
+# Environment variables
+.env
+
+# Python caches
+__pycache__/
+*.pyc
+.pytest_cache/
+.mypy_cache/
+.vscode/
+
+# FAISS index
+faiss_index/
+**/faiss_index/
+
+# Model files
+models/
+*.gguf
+
+# Large files
+*.bin
+*.pack
+*.idx

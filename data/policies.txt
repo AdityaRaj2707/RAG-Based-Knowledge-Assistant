@@ -1,0 +1,15 @@
+## Refund Policy for Premium Users
+
+Premium users are eligible for a full refund if they cancel within 30 days of their subscription start date. After 30 days, a partial refund may be issued based on the remaining subscription period, calculated on a pro-rata basis. To request a refund, please contact support with your account details and reason for cancellation. Refunds are typically processed within 5-7 business days.
+
+## Refund Policy for Standard Users
+
+Standard users are eligible for a refund only if there are service-related issues preventing access or usage, and the issue cannot be resolved by our technical support team within 48 hours of reporting. No refunds are provided for change of mind or unused portions of the subscription. All refund requests must be made within 14 days of the incident.
+
+## Data Privacy Policy
+
+We are committed to protecting your privacy. Your personal data is collected only for the purpose of providing and improving our services. We do not share your data with third parties without your explicit consent, except as required by law. You have the right to access, correct, or delete your personal information at any time through your account settings or by contacting our data protection officer. We use industry-standard encryption and security measures to protect your data.
+
+## Service Level Agreement (SLA)
+
+For premium users, we guarantee 99.9% uptime for our core services, excluding scheduled maintenance windows. In the event of downtime exceeding this guarantee, premium users may be eligible for service credits. Standard users have a 99% uptime guarantee. All maintenance windows are announced at least 24 hours in advance. For support, please open a ticket through our portal.
