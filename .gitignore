@@ -7,13 +7,23 @@ venv/
 # Python caches
 __pycache__/
 *.pyc
+*.pyd
 .pytest_cache/
 .mypy_cache/
 .vscode/
+*.swp
+*.so
+
 
 # FAISS index
 faiss_index/
 **/faiss_index/
+chroma_db/
+
+
+# Jupyter Notebook / IPython related files
+.ipynb_checkpoints/
+.ipyndb
 
 # Model files
 models/
@@ -23,3 +33,20 @@ models/
 *.bin
 *.pack
 *.idx
+
+
+# ----------------------------------------------------
+# Frontend Specific Files (React)
+# ----------------------------------------------------
+# Node modules directory (large, regenerate with 'npm install')
+frontend/node_modules/
+
+# Built production files (regenerate with 'npm run build')
+frontend/build/
+
+# Frontend local environment variables (like .env, but for React)
+frontend/.env.local # Specific to Create React App for local overrides - DO NOT COMMIT!
+
+# Other frontend related caches/configs
+frontend/coverage/  # Test coverage reports
+frontend/.DS_Store  # macOS specific directory file
