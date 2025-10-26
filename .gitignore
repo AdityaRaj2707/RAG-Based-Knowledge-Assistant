@@ -45,7 +45,7 @@ frontend/node_modules/
 frontend/build/
 
 # Frontend local environment variables (like .env, but for React)
-frontend/.env.local # Specific to Create React App for local overrides - DO NOT COMMIT!
+frontend/.env.local 
 
 # Other frontend related caches/configs
 frontend/coverage/  # Test coverage reports
